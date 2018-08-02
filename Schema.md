@@ -1,45 +1,46 @@
-# Database Schema
+## MVP Schema
 
-## `users`
-| column name       | data type | details                   |
-|:------------------|:---------:|:--------------------------|
-| `id`              | integer   | not null, primary key     |
-| `username`        | string    | not null, indexed         |
-| `email`           | string    | not null, indexed, unique |
-| `profile_pic_url` | string    | not null                  |             
-| `password_digest` | string    | not null                  |
-| `session_token`   | string    | not null, indexed, unique |
-| `created_at`      | datetime  | not null                  |
-| `updated_at`      | datetime  | not null                  |
+### Ideas
 
-+ index on `username, unique: true`
-+ index on `session_token, unique: true`
+| Column Name  | Data Type    | Details      |
+| ------------ | ------------ | ------------ |
+| id           | integer      | not null, primary key  |
+| name         | string       | not null |
+| tagline      | string       | not null |
+| redirect_url | string       | not null |
+| image_url | string     | not null |
+| category_id  | integer      | not null |
+| user_id      | integer      | not null |
 
-## `ideas`
-| column name          | data type | details                        |
-|:---------------------|:---------:|:-------------------------------|
-| `id`                 | integer   | not null, primary key          |
-| `body`               | string    | not null                       |
-| `author_id`          | integer   | not null, indexed, foreign key |
-| `image_url`          | string    | not null                       |         
-| `created_at`         | datetime  | not null                       |
-| `updated_at`         | datetime  | not null                       |
+* belongs to: user [topic] [collection]
+* has many: comments
+* has_many: upvotes
 
-+ `author_id` references `users`
-+ index on `author_id`
+### Users
 
-## `likes`
-| column name       | data type | details                        |
-|:------------------|:---------:|:-------------------------------|
-| `id`              | integer   | not null, primary key          |
-| `user_id`         | integer   | not null, indexed, foreign key |
-| `idea_id`         | integer   | not null, indexed, foreign key |             
-| `created_at`      | datetime  | not null                       |
-| `updated_at`      | datetime  | not null                       |
+| Column Name  | Data Type    | Details      |
+| ------------ | ------------ | ------------ |
+| id           | integer      | not null, primary key |
+| username     | string       | not null, unique |
+| password_digest| string | not null |
+| session_token | string |not null |
+| headline     | string | |
+| email        | string       | not null, unique |
+| website_url | string | |
+| image_url | string | |
 
-+ `user_id` references `users`  
-+ `idea_id` references `ideas`
-+ index on `[:idea_id, :user_id], unique: true`
-+ index on `:user_id, unique: true`
+* has many: ideas, comments, collections
 
-// We don't need a separate index for `idea_id` because the first index adds it for us.
+
+### Comments
+
+| Column Name  | Data Type    | Details      |
+| ------------ | ------------ | ------------ |
+| id           | integer      | not null, primary key  |
+| body | text | not null |
+| url | string | not null |
+| parent_comment_id | integer | |
+| user_id | integer | not null |
+| post_id | integer | not null |
+
+* belongs to: user, post
