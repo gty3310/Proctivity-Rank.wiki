@@ -82,7 +82,7 @@ let state = {
       user: {
         id: 17,
         username: 'username',
-        headline: 'three word phrase',
+        headline: 'phrase one',
         upvotes: [post1Id, post2Id, ...],
         submitted: [post17Id, post19Id, ...],
         made_Ideas: [Ideas50Id, ...],
