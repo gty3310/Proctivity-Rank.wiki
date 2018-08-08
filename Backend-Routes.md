@@ -25,8 +25,3 @@
 * ```POST   api/comments``` - create a new comment
 * ```DELETE api/comments/:id``` - delete a comment
 * ```PATCH  api/comments/:id``` - update a comment
-
-### `collections`
-* ```POST   api/collections``` - create a new collection
-* ```DELETE api/collections/:id``` - delete a collection
-* ```PATCH  api/collections/:id``` - update a collection

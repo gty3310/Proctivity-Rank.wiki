@@ -13,13 +13,10 @@ The following routes, defined in `App`, will render components between `NavBar`,
 
 + `/`
   + `Home`
-+ `/login`
-  + `SessionForm`
-+ `/signup`
-  + `SessionForm`
-+ `/feed`
-  + `PostIndex`
-    + `PostIndexItem`
+    + `UserForm`
+    + `SessionForm`
+    + `PostIndex`
+      + `PostIndexItem`
 + `/users/:userId`
   + `ProfileComponent`
   + `PostIndex`
@@ -28,5 +25,7 @@ The following routes, defined in `App`, will render components between `NavBar`,
   + `PostForm`
 + `/posts/:postId`
   + `PostShow`
+  + `Comments`
+  + `Comment Form`
 + `/posts/:postId/edit`
-  + `ChirpForm`
+  + `PostForm`
