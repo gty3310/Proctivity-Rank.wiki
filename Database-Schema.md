@@ -8,7 +8,7 @@
 | `name`         | string       | not null |
 | `tagline`      | string       | not null |
 | `description`      | text       | not null |
-| `image_url` | string     | not null |
+| `image_url` | string     | |
 | `user_id`      | integer      | not null, foreign key |
 
 * belongs to: user

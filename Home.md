@@ -1,9 +1,9 @@
 Welcome to the IdeasHunt wiki!
 
-##Live Website
+## Live Website
 < Website is coming, I am the place holder :) >
 
-##Directory
+## Directory
 + [MVP list](MVP-list)
 + [Schema](Database-Schema)
 + [Sample State](Sample-State)
