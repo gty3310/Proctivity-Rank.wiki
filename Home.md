@@ -1,7 +1,7 @@
 Welcome to the IdeasHunt wiki!
 
 ## Live Website
-< Website is coming, I am the place holder :) >
+[IdeasHunt](https://ideashunt.herokuapp.com/#/)
 
 ## Directory
 + [MVP list](MVP-list)
