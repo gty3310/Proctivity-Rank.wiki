@@ -33,6 +33,6 @@ Ideas Hunt, inspired by Product Hunt, is a website that list productivity ideas.
   + Adequate and appropriate seeds to demonstrate feature
 
 ### 6. Search Posts (08/14/2018, 1 days)
-  + Users can search for posts through text to see that user's profile
+  + Users can search for posts through text
 
 ### 7. Postion README (04/15/2018, 0.5 days)
